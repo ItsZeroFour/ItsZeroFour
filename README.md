@@ -2,7 +2,7 @@
 
 <p align="center"><strong><a href="https://t.me/ItsZeroFour">Telegram</a>　 <a href="mailto:itszerofourx@gmail.com">Почта</a>　 <a href="https://zerofour-lake.vercel.app/ru/resume">Резюме</a>　 <a href="https://zerofour-lake.vercel.app/ru?utm_source=github&amp;utm_medium=profile">Портфолио ↗</a></strong></p>
 
-Четыре года работал в **New Narrative**. Делал браузерные игры для Яндекса и Кинопоиска, а для кредитного сервиса разработал сканер паспорта с автосъемкой. Сейчас ищу постоянную удаленную работу по России
+Четыре года работал в **New Narrative**. Делал браузерные игры для Яндекса и Кинопоиска, а для кредитного сервиса разработал сканер паспорта с автосъемкой
 
 <a href="https://zerofour-lake.vercel.app/ru?utm_source=github&amp;utm_medium=profile#work"><img src="assets/works.png" width="100%" alt="Работы · Избранное из 60+ проектов"></a>
 <p align="center"><a href="https://zerofour-lake.vercel.app/ru/work/credit-applications?utm_source=github&amp;utm_medium=profile"><img width="33%" alt="Кредитные заявки · LCP с 3,7 до 2,1 с" src="assets/credit-applications.png"></a><a href="https://zerofour-lake.vercel.app/ru/work/ai-image-platform?utm_source=github&amp;utm_medium=profile"><img width="33%" alt="Генерация изображений · 10 000+ пользователей" src="assets/ai-image-platform.png"></a><a href="https://zerofour-lake.vercel.app/ru/work/avgust-promo?utm_source=github&amp;utm_medium=profile"><img width="33%" alt="Промо «Август» · 100 000+ участников" src="assets/avgust-promo.png"></a></p>
